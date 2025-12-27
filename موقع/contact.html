@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>متجر التقنية — تواصل معنا</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .form {
+      background: linear-gradient(180deg, rgba(21,26,33,.9), rgba(21,26,33,.6));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .form-row { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; }
+    @media (max-width: 680px) { .form-row { grid-template-columns: 1fr; } }
+    .input, textarea {
+      width: 100%;
+      background: #12161d;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--text);
+      padding: 10px 12px;
+      outline: none;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <img src="rr.jpg" alt="متجر التقنية">
+        <span>متجر التقنية</span>
+      </div>
+      <button class="nav-toggle">القائمة</button>
+      <nav class="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="phones.html">الجوالات</a>
+        <a href="computers.html">الكمبيوترات</a>
+        <a href="accessories.html">مكونات الكمبيوترات</a>
+        <a href="contact.html" class="active">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 class="reveal-once">نسعد بتواصلك</h1>
+        <p class="reveal-once">للإستفسارات والطلبات بالجملة أو التقسيط، املأ النموذج وسنرد عليك سريعاً.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>أرسل رسالة</h2>
+        <form class="form" onsubmit="event.preventDefault(); alert('تم إرسال رسالتك بنجاح!');">
+          <div class="form-row">
+            <div>
+              <label>الاسم</label>
+              <input class="input" type="text" placeholder="اسمك الكامل" required>
+            </div>
+            <div>
+              <label>الهاتف</label>
+              <input class="input" type="tel" placeholder="رقم التواصل" required>
+            </div>
+          </div>
+          <div class="form-row" style="margin-top:10px">
+            <div>
+              <label>البريد الإلكتروني</label>
+              <input class="input" type="email" placeholder="example@mail.com">
+            </div>
+            <div>
+              <label>الموضوع</label>
+              <input class="input" type="text" placeholder="موضوع الرسالة" required>
+            </div>
+          </div>
+          <div style="margin-top:10px">
+            <label>الرسالة</label>
+            <textarea placeholder="اكتب رسالتك هنا..." required></textarea>
+          </div>
+          <div style="margin-top:12px">
+            <button class="btn primary" type="submit">إرسال</button>
+            <a href="index.html" class="btn">رجوع للرئيسية</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2025 متجر التقنية — جميع الحقوق محفوظة. • <span class="badge">خدمة العملاء</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
